@@ -1,0 +1,1 @@
+# WynikiEGZINF04
